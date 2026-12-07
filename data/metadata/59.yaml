@@ -1,0 +1,39 @@
+song_id: 59
+song_dir: ch/59/
+language: zh
+play:
+  zh: 贺后骂殿
+  pinyin: he hou ma dian
+  en: Empress He Rebukes the Emperor
+first_line:
+  zh: 有贺后在金殿一声高骂
+  pinyin: you he hou zai jin dian yi sheng gao ma
+  en: Here in the golden hall, Empress He cries out in rebuke
+genre: jingju
+role_type: dan
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 有贺后在金殿一声高骂
+  zh_modern: 有贺后在金殿上高声责骂
+  en: With Empress Hehou shouting loudly in the Golden Hall
+  pinyin: you he hou zai jin dian yi sheng gao ma
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/59/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: true
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 70.281
+      duration_s_source: 70.336122
+    singer:
+      id: mal_14
+      gender: male
+      level: amateur
+note: ''
+wiki: ''

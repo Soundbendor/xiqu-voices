@@ -1,0 +1,58 @@
+song_id: 69
+song_dir: ch/69/
+language: zh
+play:
+  zh: 失街亭
+  pinyin: shi jie ting
+  en: The Loss of Jieting
+first_line:
+  zh: 两国交锋龙虎斗
+  pinyin: liang guo jiao feng long hu dou
+  en: Two states clash, dragon battling tiger
+genre: jingju
+role_type: sheng
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 两国交锋龙虎斗 各为其主统貔貅 管带三军要宽厚 赏罚中公平莫要自由
+  zh_modern: 当两个国家交锋，就像龙和虎之间的争斗，各自都是为了自己的君主和国家统率着勇猛的军队。作为军队的指挥官，管理统领三军时必须要宽厚，在赏罚上要做到公正公平，不要随心所欲，任意妄为。
+  en: When two countries clash, it is like a fight between a dragon and a tiger, each leading a valiant army for their respective
+    monarchs and countries. As the commander of the army, one must be lenient and kind when managing and commanding the three
+    armies. When it comes to rewards and punishments, one must be fair and just, without acting capriciously or arbitrarily.
+  pinyin: liang guo jiao feng long hu dou / ge wei qi zhu tong pi xiu / guan dai san jun yao kuan hou / shang fa zhong gong
+    ping mo yao zi you
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/69/wav00.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 59.999
+      duration_s_source: 60.0
+    singer:
+      id: mal_15
+      gender: male
+      level: professional
+  wav01:
+    file: ch/69/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 77.605
+      duration_s_source: 77.607755
+    singer:
+      id: mal_15
+      gender: male
+      level: professional
+note: Singer relabelled mal_14 -> mal_15 in v1.2 (SVAD spreadsheet). A blind listening test judged song 69 a different singer
+  from mal_14 (3/3, controls 6/6); for song 70 it was inconclusive.
+wiki: ''

@@ -1,0 +1,44 @@
+song_id: 75
+song_dir: ch/75/
+language: zh
+play:
+  zh: 杨门女将
+  pinyin: yang men nv jiang
+  en: Women Generals of the Yang Family
+first_line:
+  zh: 风萧萧雾漫漫星光惨淡
+  pinyin: feng xiao xiao wu man man xing guang cai dan
+  en: The wind howls, the mist spreads, the starlight is dim
+genre: jingju
+role_type: dan
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 风萧萧 雾漫漫 星光惨淡 人呐喊 胡笳喧 山鸣谷动 杀声震天 一路行来天色晚 不觉得月上东山 风吹惊沙扑人面 雾述衰草不着边 披荆斩棘东南走
+  zh_modern: 风声萧萧，雾气弥漫，星光显得黯淡，人们在呐喊，胡笳的声音喧嚣，山谷回声震天，杀声此起彼伏。一路行来天色已晚，不知不觉间月亮已经升上东山。风吹起沙砾，迎面扑来，雾气笼罩下的枯草无边无际。我披荆斩棘，一路向东南方向走去。
+  en: The wind blew rustlingly, and the mist spread everywhere, dimming the starlight. People shouted, and the sound of the
+    Hu Jia flute echoed through the valleys, creating a deafening noise with the cries of battle. As I traveled along, the
+    sky darkened, and before I knew it, the moon had risen over the eastern mountains. The wind blew sand in my face, and
+    the withered grass under the mist stretched endlessly. I forged ahead, cutting through thorns and briars, heading southeast.
+  pinyin: feng xiao xiao / wu man man / xing guang can dan / ren na han / hu jia xuan / shan ming gu dong / sha sheng zhen
+    tian / yi lu xing lai tian se wan / bu jue de yue shang dong shan / feng chui jing sha pu ren mian / wu shu shuai cao
+    bu zhe bian / pi jing zhan ji dong nan zou
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/75/wav00.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 16
+      duration_s: 100.949
+      duration_s_source: 101.264059
+    singer:
+      id: fem_x
+      gender: female
+      level: mixed
+note: ''
+wiki: ''

@@ -1,0 +1,39 @@
+song_id: 58
+song_dir: ch/58/
+language: zh
+play:
+  zh: 六月雪
+  pinyin: liu yue xue
+  en: Snow in June
+first_line:
+  zh: 没来由遭刑宪受此大难
+  pinyin: mei lai you zao xing xian shou ci da nan
+  en: For no reason I am punished and suffer this great ordeal
+genre: jingju
+role_type: dan
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 没来由遭刑宪受此大难
+  zh_modern: 无缘无故地遭受刑罚，遭受了如此大的灾难
+  en: Unexpectedly, I was subjected to punishment and suffered such a great disaster.
+  pinyin: mei lai you zao xing xian shou ci da nan
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/58/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: true
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 87.299
+      duration_s_source: 87.380023
+    singer:
+      id: mal_14
+      gender: male
+      level: amateur
+note: ''
+wiki: ''

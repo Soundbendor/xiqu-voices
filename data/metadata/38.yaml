@@ -1,0 +1,58 @@
+song_id: 38
+song_dir: ch/38/
+language: zh
+play:
+  zh: 甘露寺
+  pinyin: gan lu si
+  en: Ganlu Temple
+first_line:
+  zh: 深宫无处不飞花
+  pinyin: shen gong wu chu bu fei hua
+  en: In the deep palace, petals fly everywhere
+genre: jingju
+role_type: sheng
+emotion_tags:
+- enjoyment
+sentiment: positive
+lyrics:
+  zh: 深宫无处不飞花 半生戎马配娇娃 朝欢暮乐无牵挂 耳听笙歌闹喧哗
+  zh_modern: 深宫之中，处处都飘飞着花瓣；半生戎马生涯，如今配得上娇美的佳人。从早到晚，欢乐无忧，没有任何牵挂；耳边传来笙歌的喧闹声，热闹非常。
+  en: Within the deep palace, petals float everywhere; after a life half spent in war, you now deserve a beautiful woman.
+    From morning to night, you are filled with joy and carefree, without any worries; the hustle and bustle of the flute and
+    singing music fills your ears, making it lively and festive.
+  pinyin: shen gong wu chu bu fei hua / ban sheng rong ma pei jiao wa / zhao huan mu le wu qian gua / er ting sheng ge nao
+    xuan hua
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/38/wav00.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 60.63
+      duration_s_source: 62.176689
+    singer:
+      id: mal_01
+      gender: male
+      level: amateur
+  wav01:
+    file: ch/38/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 62.311
+      duration_s_source: 62.661859
+    singer:
+      id: mal_01
+      gender: male
+      level: amateur
+note: ''
+wiki: ''

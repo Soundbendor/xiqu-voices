@@ -1,0 +1,66 @@
+song_id: 41
+song_dir: ch/41/
+language: zh
+play:
+  zh: 空城计
+  pinyin: kong cheng ji
+  en: The stratagem of the empty city
+first_line:
+  zh: 我本是卧龙岗散淡的人
+  pinyin: wo ben shi wo long gang san dan de ren
+  en: I am but a carefree man of Sleeping Dragon Ridge
+genre: jingju
+role_type: sheng
+emotion_tags:
+- content
+- pride
+sentiment: positive
+lyrics:
+  zh: 我本是卧龙岗散淡的人 凭阴阳如反掌博古通今 先帝爷下南阳御驾三请 算就了汉家的业鼎足三分 官封到武乡侯执掌帅印 东西战南北剿保定乾坤 周文王访姜尚周室大振 汉诸葛怎比得前辈的先生 闲无事在敌楼我亮一亮琴音 我面前缺少个知音的人
+  zh_modern: 我原本是一个在卧龙岗过着悠闲生活的人，精通阴阳之术，博古通今。先帝在南阳时，三次亲自来邀请我，我因此为汉朝立下了基业，实现了三国鼎立的局面。我被封为武乡侯，执掌帅印，东征西战，南征北剿，保卫了国家的安定。周文王访得姜尚，周室因此大振，但我这个汉朝的诸葛亮，怎么敢与那些前辈相提并论呢？闲暇无事时，我在敌楼上弹奏一曲琴音，但遗憾的是，我面前缺少一个能懂我心声的知音。
+  en: I was originally a man who lived a leisurely life in Wolonggang, proficient in the arts of Yin and Yang, and knowledgeable
+    in both ancient and modern affairs. When the late emperor was in Nanyang, he invited me personally three times, and it
+    was because of this that I established the foundation for the Han Dynasty, achieving the situation of the Three Kingdoms
+    standing in equal power. I was appointed as the Marquis of Wuxiang and took control of the general's seal. I led battles
+    to the east and west, north and south, defending the stability of the country. King Wen of Zhou found Jiang Shang, and
+    the Zhou Dynasty flourished because of him. But how dare I, Zhuge Liang of the Han Dynasty, compare myself to those predecessors?
+    When I have nothing to do in my leisure time, I play a tune on the qin on the enemy tower. However, unfortunately, I lack
+    a soulmate who can understand the depths of my heart.
+  pinyin: wo ben shi wo long gang san dan de ren / ping yin yang ru fan zhang bo gu tong jin / xian di ye xia nan yang yu
+    jia san qing / suan jiu le han jia de ye ding zu san fen / guan feng dao wu xiang hou zhi zhang shuai yin / dong xi zhan
+    nan bei jiao bao ding qian kun / zhou wen wang fang jiang shang zhou shi da zhen / han zhu ge zen bi de qian bei de xian
+    sheng / xian wu shi zai di lou wo liang yi liang qin yin / wo mian qian que shao ge zhi yin de ren
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/41/wav00.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 373.366
+      duration_s_source: 376.0
+    singer:
+      id: mal_01
+      gender: male
+      level: amateur
+  wav01:
+    file: ch/41/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 332.914
+      duration_s_source: 336.671474
+    singer:
+      id: mal_01
+      gender: male
+      level: amateur
+note: ''
+wiki: ''

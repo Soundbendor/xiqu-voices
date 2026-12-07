@@ -1,0 +1,70 @@
+song_id: 23
+song_dir: ch/23/
+language: zh
+play:
+  zh: ''
+  pinyin: ''
+  en: ''
+first_line:
+  zh: 只是形龌龊
+  pinyin: zhi shi xing wo chuo
+  en: Only he looks filthy
+qupai:
+  zh: 锁南枝
+  pinyin: suo nan zhi
+genre: kunqu
+role_type: dan
+emotion_tags:
+- remorse
+- ashamed
+sentiment: negative
+lyrics:
+  zh: 只是形龌龊 身邋遢 衣衫褴褛 把人唬杀 且住 我想他也不是负心的人 又道一夜夫妻百夜恩哩 毕竟还想枕边情 不说眼前话 好似出园菜 做了落树花 我细寻思 教我如何价 呀 说话之间 又早初更时分 我且闭门进去罢 咳 崔氏吓崔氏 你好命苦
+    阿呀你好命薄吓 奴薄命 天折罚 一双眼睛呀啐只当瞎
+  zh_modern: 只是他形貌龌龊，衣着邋遢，衣衫褴褛，让人看了吓一跳。不过，我想他也不是一个负心的人，毕竟俗话说“一夜夫妻百夜恩”，他可能还念着枕边之情，不愿提及眼前之事。他就像出园的菜，成了落树的花，我仔细思量，却不知该如何是好。呀，说话间已是初更时分，我还是先关门进去吧。咳，崔氏啊崔氏，你的命好苦啊，你的命好薄啊！我薄命之人，遭受天罚，这一双眼睛啊，干脆当作瞎了算了。
+  en: His appearance is dirty, his clothes are slovenly and ragged, making people frightened when they see him. However, I
+    don't think he is a faithless person. After all, as the saying goes, "A couple who sleep together for one night will remain
+    grateful for each other for hundreds of nights." He might still miss the love by his bedside and doesn't want to mention
+    the current situation. He is like vegetables out of the garden, flowers fallen from the tree. I have carefully considered
+    it, but I don't know what to do. Ah, as we speak, it's already the beginning of the first watch. I'll just close the door
+    and go inside first. Alas, Mrs. Cui, how bitter and miserable your fate is! As a person with a miserable fate, I suffer
+    from heaven's punishment. I'd rather consider this pair of eyes as blind.
+  pinyin: zhi shi xing wo chuo / shen la ta / yi shan lan lv / ba ren hu sha / qie zhu / wo xiang ta ye bu shi fu xin de ren
+    / you dao yi ye fu qi bai ye en li / bi jing hai xiang zhen bian qing / bu shuo yan qian hua / hao si chu yuan cai / zuo
+    le luo shu hua / wo xi xin si / jiao wo ru he jia / ya / shuo hua zhi jian / you zao chu geng shi fen / wo qie bi men
+    jin qu ba / ke / cui shi xia cui shi / ni hao ming ku / a ya ni hao ming bo xia / nu bo ming / tian zhe fa / yi shuang
+    yan jing ya cui zhi dang xia
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/23/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 266.494
+      duration_s_source: 276.0
+    singer:
+      id: fem_02
+      gender: female
+      level: amateur
+  wav01:
+    file: ch/23/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 270.413
+      duration_s_source: 280.0
+    singer:
+      id: fem_02
+      gender: female
+      level: amateur
+note: ''
+wiki: ''

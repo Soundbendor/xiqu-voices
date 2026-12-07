@@ -1,0 +1,41 @@
+song_id: 55
+song_dir: ch/55/
+language: zh
+play:
+  zh: 孽海记-思凡
+  pinyin: nie hai ji-si fan
+  en: 'Sea of Sins: Longing for the World'
+first_line:
+  zh: 昔日有个目莲僧
+  pinyin: xi ri you ge mu lian seng
+  en: In days of old there was a monk named Mulian
+genre: jingju
+role_type: dan
+emotion_tags:
+- compassion
+- piety
+sentiment: positive
+lyrics:
+  zh: 昔日有个目莲僧 救母亲临地狱门
+  zh_modern: 过去有个目莲僧，为了救母亲曾来到地狱的门前。
+  en: In the past, there was a monk named Mulian who came to the gates of hell to save his mother.
+  pinyin: xi ri you ge mu lian seng / jiu mu qin lin di yu men
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/55/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 56.328
+      duration_s_source: 62.572426
+    singer:
+      id: fem_08
+      gender: female
+      level: professional
+note: ''
+wiki: ''

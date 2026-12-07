@@ -1,0 +1,135 @@
+song_id: 19
+song_dir: ch/19/
+language: zh
+play:
+  zh: 红娘-逾墙
+  pinyin: hong niang-yu qiang
+  en: 'Hongniang: Climbing the Wall'
+first_line:
+  zh: 叫张生隐藏在棋盘之下
+  pinyin: jiao zhang sheng yin cang zai qi pan zhi xia
+  en: I tell Zhang Sheng to hide beneath the chessboard
+genre: jingju
+role_type: dan
+emotion_tags:
+- pleased
+- naughty
+sentiment: positive
+lyrics:
+  zh: 叫张生隐藏在棋盘之下 我步步行来你步步爬 放大胆忍气吞声休害怕 这件事倒叫我乱如麻 可算得是一段风流佳话 听号令且莫要惊动了她
+  zh_modern: 让张生你藏在棋盘下面，我一步步走近你便一步步地爬出来。你要大胆点，忍住气不要出声也别害怕，这件事倒是让我心乱如麻，不过也可以算作是一段风流佳话了。听我号令，且不要惊动了她。
+  en: Hide under the chessboard, Zhang Sheng. As I step closer, you can crawl out gradually. Be bold, hold your breath, and
+    don't make a sound or be afraid. This matter has left me in a state of confusion, but it can also be considered as a romantic
+    tale. Follow my instructions and don't disturb her.
+  pinyin: jiao zhang sheng yin cang zai qi pan zhi xia / wo bu bu xing lai ni bu bu pa / fang da dan ren qi tun sheng xiu
+    hai pa / zhe jian shi dao jiao wo luan ru ma / ke suan de shi yi duan feng liu jia hua / ting hao ling qie mo yao jing
+    dong le ta
+n_recordings: 7
+recordings:
+  wav00:
+    file: ch/19/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: true
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 35.086
+      duration_s_source: 35.334853
+    singer:
+      id: mal_14
+      gender: male
+      level: amateur
+  wav01:
+    file: ch/19/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 96000
+      channels: 2
+      bit_depth: 24
+      duration_s: 34.323
+      duration_s_source: 38.06874
+    singer:
+      id: fem_11
+      gender: female
+      level: professional
+  wav02:
+    file: ch/19/wav02.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 38.486
+      duration_s_source: 38.510385
+    singer:
+      id: fem_11
+      gender: female
+      level: professional
+  wav03:
+    file: ch/19/wav03.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 96000
+      channels: 2
+      bit_depth: 24
+      duration_s: 34.429
+      duration_s_source: 37.675115
+    singer:
+      id: fem_11
+      gender: female
+      level: professional
+  wav04:
+    file: ch/19/wav04.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 38.589
+      duration_s_source: 38.658685
+    singer:
+      id: fem_11
+      gender: female
+      level: professional
+  wav05:
+    file: ch/19/wav05.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 35.776
+      duration_s_source: 36.808503
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+  wav06:
+    file: ch/19/wav06.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 36.216
+      duration_s_source: 37.127642
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+note: ''
+wiki: ''

@@ -1,0 +1,42 @@
+song_id: 54
+song_dir: ch/54/
+language: zh
+play:
+  zh: 拾玉镯
+  pinyin: shi yu zhuo
+  en: Picking Up the Jade Bracelet
+first_line:
+  zh: 清早起我这里急忙梳洗
+  pinyin: qing zao qi wo zhe li ji mang shu xi
+  en: Up early in the morning, I hurry to wash and comb my hair
+genre: jingju
+role_type: dan
+emotion_tags:
+- happy
+- childlike
+sentiment: positive
+lyrics:
+  zh: 清早起我这里急忙梳洗 习针黹喂雄鸡母女相依
+  zh_modern: 清晨，我匆忙起床梳洗打扮，学习针线活，喂养公鸡，我们母女两人相依为命。
+  en: Early in the morning, I hurriedly got up to wash and dress, learned sewing skills, fed the rooster, and relied on each
+    other as mother and daughter.
+  pinyin: qing zao qi wo zhe li ji mang shu xi / xi zhen zhi wei xiong ji mu nv xiang yi
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/54/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 63.181
+      duration_s_source: 69.93068
+    singer:
+      id: fem_07
+      gender: female
+      level: professional
+note: ''
+wiki: ''

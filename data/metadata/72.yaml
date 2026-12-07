@@ -1,0 +1,45 @@
+song_id: 72
+song_dir: ch/72/
+language: zh
+play:
+  zh: 四郎探母-哭堂
+  pinyin: si lang tan mu-ku tang
+  en: 'Silang Visits His Mother: Weeping in the Hall'
+first_line:
+  zh: 杨四郎心中似刀裁
+  pinyin: yang si lang xin zhong si dao cai
+  en: Yang Silang's heart feels cut by a knife
+genre: jingju
+role_type: sheng
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 杨四郎心中似刀裁 舍不得老娘年高迈 舍不得六贤弟将英才 舍不得二贤妹未出闺门外 实难舍结发的夫妻两分开 罢 杨四郎把心肠改 急回番营莫迟挨 狠心肠一家人推帐外
+  zh_modern: 杨四郎心中如刀割，难以割舍年迈的母亲，也舍不得才华横溢的六位贤弟，更舍不得两位尚未出嫁的贤妹。他实在难以与结发的妻子分开。罢了，杨四郎决心改变心意，急忙赶回番营，不敢有片刻的耽误。他狠下心来，将家人都推到了心门之外。
+  en: Yang Silang's heart felt like it was being cut by a knife. He found it difficult to part with his elderly mother, the
+    six talented and virtuous brothers, and even more so, his two virtuous sisters who were yet to be married. He was truly
+    unable to separate from his wife who had shared the same pillow with him. Well, Yang Silang made up his mind to change
+    his intention, and hurried back to the foreign camp without a moment's delay. With a hard heart, he pushed his family
+    out of his heart's door.
+  pinyin: yang si lang xin zhong shi dao cai / she bu de lao niang nian gao mai / she bu de liu xian di jiang ying cai / she
+    bu de er xian mei wei chu gui men wai / shi nan she jie fa de fu qi liang fen kai / ba / yang si lang ba xin chang gai
+    / ji hui fan ying mo chi ai / hen xin chang yi jia ren tui zhang wai
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/72/wav00.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 16
+      duration_s: 111.653
+      duration_s_source: 111.994921
+    singer:
+      id: mal_x
+      gender: male
+      level: mixed
+note: ''
+wiki: ''

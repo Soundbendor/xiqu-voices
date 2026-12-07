@@ -1,0 +1,44 @@
+song_id: 71
+song_dir: ch/71/
+language: zh
+play:
+  zh: 红娘-悔婚
+  pinyin: hong niang-hui hun
+  en: 'Hongniang: Breaking the Engagement'
+first_line:
+  zh: 我红娘将说是一声请
+  pinyin: wo hong niang jiang shuo shi yi sheng qing
+  en: I, Hongniang, simply say "please"
+genre: jingju
+role_type: dan
+emotion_tags:
+- confronting
+- brave
+sentiment: positive
+lyrics:
+  zh: 我红娘将说是一声请 他就想今日做新人 夫人名亚赛过将军令 又好比君命诏不俟驾而行 我从来是心硬 今日一见也同情
+  zh_modern: 我红娘只要说一声"请"，他就想今天就能成为新郎。夫人的名声，亚赛过将军的命令，又好比君王的诏书，不容许有片刻的犹豫和等待。我一向是心肠硬的，但今天一见他，也忍不住同情他。
+  en: As soon as I, Hongniang, utter the word "please," he dreams of becoming a groom today. Madame's reputation surpasses
+    even the command of a general, and is comparable to the imperial edict of a monarch, leaving no room for hesitation or
+    delay. I have always been stern-hearted, but upon seeing him today, I cannot help but feel sympathy for him.
+  pinyin: wo hong niang jiang shuo shi yi sheng qing / ta jiu xiang jin ri zuo xin ren / fu ren ming ya sai guo jiang jun
+    ling / you hao bi jun ming zhao bu qi jia er xing / wo cong lai shi xin ying / jin ri yi jian ye tong qing
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/71/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 32
+      duration_s: 36.958
+      duration_s_source: 36.959048
+    singer:
+      id: fem_11
+      gender: female
+      level: professional
+note: there are some talking in the end, need to be trimmed permanently
+wiki: ''

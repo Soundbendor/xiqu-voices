@@ -1,0 +1,58 @@
+song_id: 48
+song_dir: ch/48/
+language: zh
+play:
+  zh: 文昭关
+  pinyin: wen zhao guan
+  en: Passing Zhao Pass
+first_line:
+  zh: 过了一天又一天
+  pinyin: guo le yi tian you yi tian
+  en: One day passes, and then another
+genre: jingju
+role_type: sheng
+emotion_tags:
+- desperate
+- in trouble
+sentiment: negative
+lyrics:
+  zh: 过了一天又一天 心中好似滚油煎 腰中枉挂三尺剑 不能报却父母冤
+  zh_modern: 日子一天天过去，我内心的焦虑就像被滚油煎熬一般。虽然身上挂着三尺长剑，但却无法为父母报仇雪恨。
+  en: As the days go by, my anxiety grows like being tortured by boiling oil. Though I carry a three-foot-long sword, I cannot
+    avenge my parents' death.
+  pinyin: guo le yi tian you yi tian / xin zhong hao si gun you jian / yao zhong wang gua san chi jian / bu neng bao que fu
+    mu yuan
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/48/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 29.101
+      duration_s_source: 33.04
+    singer:
+      id: mal_02
+      gender: male
+      level: professional
+  wav01:
+    file: ch/48/wav01.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 21.15
+      duration_s_source: 32.076553
+    singer:
+      id: mal_x
+      gender: male
+      level: mixed
+note: ''
+wiki: ''

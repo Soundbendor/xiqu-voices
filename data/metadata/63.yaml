@@ -1,0 +1,40 @@
+song_id: 63
+song_dir: ch/63/
+language: zh
+play:
+  zh: 龙凤呈祥
+  pinyin: long feng cheng xiang
+  en: Auspicious Dragon and Phoenix
+first_line:
+  zh: 昔日梁鸿配孟光
+  pinyin: xi ri liang hong pei meng guang
+  en: In days of old, Liang Hong was wed to Meng Guang
+genre: jingju
+role_type: dan
+emotion_tags:
+- narrating
+sentiment: positive
+lyrics:
+  zh: 昔日梁鸿配孟光
+  zh_modern: 过去梁鸿配娶了孟光。
+  en: In the past, Liang Hong married Meng Guang.
+  pinyin: xi ri liang hong pei meng guang
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/63/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: true
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 52.147
+      duration_s_source: 52.272925
+    singer:
+      id: mal_14
+      gender: male
+      level: amateur
+note: ''
+wiki: ''

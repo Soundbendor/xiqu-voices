@@ -1,0 +1,72 @@
+song_id: 30
+song_dir: ch/30/
+language: zh
+play:
+  zh: 霸王别姬
+  pinyin: ba wang bie ji
+  en: Farewell My Concubine
+first_line:
+  zh: 看大王在帐中和衣睡稳
+  pinyin: kan dai wang zai zhang zhong he yi shui wen
+  en: I see the King sleeping soundly in his tent, still in his clothes
+genre: jingju
+role_type: dan
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 看大王在帐中和衣睡稳 我这里出帐外且散愁情 轻移步走向前荒郊站定 猛抬头见碧落月色清明
+  zh_modern: 看大王在帐篷中穿着衣服安稳地睡着，我这便走出帐篷去排解心中的愁绪。我轻轻地移动脚步，走到前面的荒野停下，猛然抬头，只见碧空如洗，月色清明。
+  en: Seeing the king sleeping soundly in the tent with his clothes on, I stepped out to dispel the melancholy in my heart.
+    I moved forward slowly, stopped in the wilderness ahead, and looked up suddenly, only to see the azure sky washed clean
+    and the moon shining brightly.
+  pinyin: kan da wang zai zhang zhong he yi shui wen / wo zhe li chu zhang wai qie san chou qing / qing yi bu zou xiang qian
+    huang jiao zhan ding / meng tai tou jian bi luo yue se qing ming
+n_recordings: 3
+recordings:
+  wav00:
+    file: ch/30/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 116.34
+      duration_s_source: 117.968118
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+  wav01:
+    file: ch/30/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 117.695
+      duration_s_source: 120.271497
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+  wav02:
+    file: ch/30/wav02.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: true
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 56.554
+      duration_s_source: 58.898685
+    singer:
+      id: mal_14
+      gender: male
+      level: amateur
+note: ''
+wiki: ''

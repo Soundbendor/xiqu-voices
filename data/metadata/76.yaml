@@ -1,0 +1,41 @@
+song_id: 76
+song_dir: ch/76/
+language: zh
+play:
+  zh: 望江亭
+  pinyin: wang jiang ting
+  en: Riverside Pavilion
+first_line:
+  zh: 独守空帷暗长叹
+  pinyin: du shou kong zhang an chang tan
+  en: Alone behind empty curtains, I sigh in secret
+genre: jingju
+role_type: dan
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 独守空帷暗长叹 芳心寂寞有谁怜 孀居愁苦泪洗面 为避狂徒到此间
+  zh_modern: 独自一人守着空荡荡的帷帐，暗自长长地叹息，内心的孤独和寂寞又有谁会来怜惜呢？作为一个寡妇，我因为愁苦而泪流满面，为了躲避那些狂妄之徒才来到这个地方。
+  en: Alone, I sit before the empty curtain, sighing deeply in solitude. Who would pity my loneliness and desolation? As a
+    widow, I am overwhelmed by sorrow and tears, and I came to this place to escape from those reckless men.
+  pinyin: du shou kong wei an chang tan / fang xin ji mo you shui lian / shuang ju chou ku lei xi mian / wei bi kuang tu dao
+    ci jian
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/76/wav00.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 73.919
+      duration_s_source: 100.191224
+    singer:
+      id: fem_x
+      gender: female
+      level: mixed
+note: ''
+wiki: ''

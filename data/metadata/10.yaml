@@ -1,0 +1,149 @@
+song_id: 10
+song_dir: ch/10/
+language: zh
+play:
+  zh: 空城计
+  pinyin: kong cheng ji
+  en: The stratagem of the empty city
+first_line:
+  zh: 我正在城楼观山景
+  pinyin: wo zheng zai cheng lou guan shan jing
+  en: I was on the city tower, gazing at the mountain scenery
+genre: jingju
+role_type: sheng
+emotion_tags:
+- confident
+- composed
+sentiment: positive
+lyrics:
+  zh: 我正在城楼观山景 耳听得城外乱纷纷 旌旗招展空翻影 却原来是司马发来的兵 我也曾差人去打听 打听得司马领兵往西行 一来是马谡无谋少才能 二来是将帅不和失街亭 你连得三城多侥幸 贪而无厌你又夺我西城 诸葛亮在敌楼把驾等 等候了司马到此谈谈心
+    西城的街道打扫净 预备着司马好屯兵 诸葛亮无有别的敬 早预备下羊羔美酒犒赏你的三军 既到此就该把城进 为什么犹豫不定 进退两难为的是何情 左右琴童人两个 我是又无有埋伏又无有兵 你莫要胡思乱想心不定 你就来来来请上城来听我抚琴
+  zh_modern: 我正在城楼上观赏山景，忽然听到城外乱哄哄的声音，旌旗飘扬却只是空有其表，原来是司马懿发来的军队。我也曾派人去打探，得知司马懿的军队正在向西行进。一方面是因为马谡缺乏谋略和才能，另一方面则是因为将领之间不和，导致街亭失守。你接连攻下三城，已是侥幸，却又贪得无厌，想要夺取我的西城。诸葛亮已在敌楼上等候，准备与司马懿谈谈心。西城的街道已经打扫干净，为司马懿的军队准备好屯兵的地方。诸葛亮没有其他敬意，只是准备了羊羔和美酒，以犒赏你的军队。既然已经来到这里，就应该进城，为何犹豫不决，进退两难？我身边只有两个琴童，既无埋伏也无兵力。你无需胡思乱想，心神不定。来吧，上城来听我抚琴。
+  en: I was watching the mountain scenery on the city wall, suddenly I heard the noisy sound outside the city. The flags were
+    flying but they were just empty symbols. It turned out to be the army sent by Sima Yi. I also sent someone to scout and
+    learned that Sima Yi's army was moving west. On one hand, it was because Ma Su lacked strategy and talent; on the other
+    hand, it was because of the disharmony between generals that led to the loss of Jie Ting. You have captured three cities
+    consecutively, which is already lucky, but you are still greedy and want to seize my Xicheng. Zhuge Liang is waiting on
+    the enemy tower, ready to talk to Sima Yi. The streets of Xicheng have been cleaned up, preparing places for Sima Yi's
+    troops to garrison. Zhuge Liang has no other respects, but only prepared lambs and fine wine to reward your troops. Since
+    you have already come here, you should enter the city. Why hesitate and be in a dilemma? I only have two young musicians
+    by my side, without ambush or troops. You don't need to be distracted and uneasy. Come on, come up to the city and listen
+    to me play the zither.
+  pinyin: wo zheng zai cheng lou guan shan jing / er ting de cheng wai luan fen fen / jing qi zhao zhan kong fan ying / que
+    yuan lai shi si ma fa lai de bing / wo ye ceng chai ren qu da ting / da ting de si ma ling bing wang xi xing / yi lai
+    shi ma su wu mou shao cai neng / er lai shi jiang shuai bu he shi jie ting / ni lian de san cheng duo jiao xing / tan
+    er wu yan ni you duo wo xi cheng / zhu ge liang zai di lou ba jia deng / deng hou le si ma dao ci tan tan xin / xi cheng
+    de jie dao da sao jing / yu bei zhe si ma hao tun bing / zhu ge liang wu you bie de jing / zao yu bei xia yang gao mei
+    jiu kao shang ni de san jun / ji dao ci jiu gai ba cheng jin / wei shen me you yu bu ding / jin tui liang nan wei de shi
+    he qing / zuo you qin tong ren liang ge / wo shi you wu you mai fu you wu you bing / ni mo yao hu si luan xiang xin bu
+    ding / ni jiu lai lai lai qing shang cheng lai ting wo fu qin
+n_recordings: 7
+recordings:
+  wav00:
+    file: ch/10/wav00.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 188.826
+      duration_s_source: 190.406531
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav01:
+    file: ch/10/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 24
+      duration_s: 171.815
+      duration_s_source: 184.803061
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav02:
+    file: ch/10/wav02.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 188.835
+      duration_s_source: 190.354286
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav03:
+    file: ch/10/wav03.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 24
+      duration_s: 169.799
+      duration_s_source: 182.812086
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav04:
+    file: ch/10/wav04.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 172.842
+      duration_s_source: 177.134286
+    singer:
+      id: mal_01
+      gender: male
+      level: amateur
+  wav05:
+    file: ch/10/wav05.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 187.045
+      duration_s_source: 192.0
+    singer:
+      id: mal_01
+      gender: male
+      level: amateur
+  wav06:
+    file: ch/10/wav06.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 34.137
+      duration_s_source: 192.0
+      source_metadata_mismatch: received metadata said 1 ch, 44100 Hz, 24-bit, 192.0 s
+    singer:
+      id: mal_x
+      gender: male
+      level: mixed
+note: ''
+wiki: ''

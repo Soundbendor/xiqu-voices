@@ -1,0 +1,44 @@
+song_id: 52
+song_dir: ch/52/
+language: zh
+play:
+  zh: 卖苗郎
+  pinyin: mai miao lang
+  en: Selling Miaolang
+first_line:
+  zh: 一碗泪换来了一碗饭
+  pinyin: yi wan lei huan lai le yi wan fan
+  en: A bowl of tears bought a bowl of rice
+genre: yuju
+role_type: dan
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 一碗泪换来了一碗饭 为的是老公爹长寿百年 先敬婆我的老婆婆后敬爹 苗郎不见 柳迎春我苦上加苦 难上添难 去了愁眉强装笑脸 我的苗郎儿呀 儿咽肚里边
+  zh_modern: 用一碗泪水换来了一碗饭，只为了我的公公能够长寿百年。我先敬婆婆，再敬父亲。现在苗郎不在，柳迎春我更加痛苦，更加艰难。即使心中满是忧愁，我也要强装笑脸。我的苗郎儿啊，你的苦楚我只能默默忍受，藏在心里。
+  en: In exchange for a bowl of tears, I earned a bowl of rice, all for my father-in-law to live a long and healthy life.
+    I offer respect to my mother-in-law first, and then to my father-in-law. Now with Miao Lang gone, Liu Yingchun suffers
+    even more pain and hardship. Despite my heart filled with sorrow, I must put on a brave face. My dear Miao Lang, your
+    pain I can only endure silently, hidden deep in my heart.
+  pinyin: yi wan lei huan lai le yi wan fan / wei de shi lao gong die chang shou bai nian / xian jing po wo de lao po po hou
+    jing die / miao lang bu jian / liu ying chun wo ku shang jia ku / nan shang tian nan / qu le chou mei qiang zhuang xiao
+    lian / wo de miao lang er ya / er yan du li bian
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/52/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 142.99
+      duration_s_source: 152.745578
+    singer:
+      id: fem_05
+      gender: female
+      level: professional
+note: ''
+wiki: ''

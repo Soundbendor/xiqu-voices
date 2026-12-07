@@ -1,0 +1,63 @@
+song_id: 24
+song_dir: ch/24/
+language: zh
+play:
+  zh: 牡丹亭-寻梦
+  pinyin: mu dan ting-xun meng
+  en: 'The Peony Pavilion: Seeking the Dream'
+first_line:
+  zh: 那一答可是湖山石边
+  pinyin: na yi da ke shi hu shan shi bian
+  en: Over there, is that not the lakeside rockery?
+qupai:
+  zh: 忒忒令
+  pinyin: Te te ling
+genre: kunqu
+role_type: dan
+emotion_tags:
+- happy
+- memories
+- love
+sentiment: positive
+lyrics:
+  zh: 那一答可是湖山石边 这一答是牡丹亭畔 嵌雕栏芍药芽儿浅 一丝丝垂杨线 一丢丢榆荚钱 线儿春甚金钱吊转
+  zh_modern: 那里是湖山石边，这里是牡丹亭畔，雕花的栏杆里芍药刚刚发芽，浅浅的。一丝丝杨柳垂下，像一条条垂杨线，一丢丢榆树的荚子像铜钱一般大小。这些垂杨线和榆荚，就像是春天的使者，把春天的气息一点点地吊转过来。
+  en: Over there is the lakeside mountain and rock area, while here is the Peony Pavilion. The peonies in the carved balustrade
+    have just sprouted, barely noticeable. The wisps of willows hang down like threads, and the tiny pods of elm trees are
+    as big as copper coins. These willow threads and elm pods, like messengers of spring, slowly bring in the breath of spring.
+  pinyin: na yi da ke shi hu shan shi bian / zhe yi da shi mu dan ting pan / qian diao lan shao yao ya er qian / yi si si
+    chui yang xian / yi diu diu yu jia qian / xian er chun shen jin qian diao zhuan
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/24/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 245.469
+      duration_s_source: 250.0
+    singer:
+      id: fem_02
+      gender: female
+      level: amateur
+  wav01:
+    file: ch/24/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 248.07
+      duration_s_source: 250.0
+    singer:
+      id: fem_02
+      gender: female
+      level: amateur
+note: ''
+wiki: ''

@@ -1,0 +1,67 @@
+song_id: 16
+song_dir: ch/16/
+language: zh
+play:
+  zh: 将相和
+  pinyin: Jiang xiang he
+  en: The General and the Minister Reconcile
+first_line:
+  zh: 扶赵邦用心机深思苦想
+  pinyin: fu zhao bang yong xin ji shen si ku xiang
+  en: Supporting the State of Zhao, I rack my mind with deep and anxious thought
+aria_title:
+  zh: 蔺相如 回府
+  pinyin: lin xiang ru hui fu
+  en: Lin Xiangru returns home
+genre: jingju
+role_type: sheng
+emotion_tags:
+- worried
+sentiment: negative
+lyrics:
+  zh: 扶赵邦用心机深思苦想 都只为廉颇老将自逞刚强 闷怀衷肠 列国中唯我邦独把秦挡 全凭着文和武共保家邦 回朝来赏功劳金殿封相 老将军气量狭与我参商 为此事终朝挂怀好叫我心中不爽 怎能够劝老将回转心肠
+  zh_modern: 为了辅佐赵国，我费尽心机，日夜深思苦想。只因为廉颇老将军自恃刚强，我心中郁闷，愁绪难解。列国之中只有我们赵国能独力抵挡秦国，全靠文臣武将同心协力保卫国家。我回朝后论功行赏，在金殿上被封为丞相，老将军却气量狭小，处处与我作对。为了这件事我整天挂在心上，心里很不痛快，怎样才能劝老将军回心转意呢？
+  en: 'To support the State of Zhao I rack my mind in deep and anxious thought, all because the old general Lian Po, proud
+    of his own strength, bears a grudge, and my heart is heavy. Among all the states, ours alone stands up to Qin, relying
+    on civil and military officials together to defend the realm. When I returned to court I was rewarded and named chancellor
+    in the golden hall, but the narrow-minded old general has turned against me. This weighs on me day and night and gives
+    me no peace: how can I persuade the old general to change his heart?'
+  pinyin: fu zhao bang yong xin ji shen si ku xiang / dou zhi wei lian po lao jiang zi cheng gang qiang / men huai zhong chang
+    / lie guo zhong wei wo bang du ba qin dang / quan ping zhe wen he wu gong bao jia bang / hui chao lai shang gong lao jin
+    dian feng xiang / lao jiang jun qi liang xia yu wo shen shang / wei ci shi zhong chao gua huai hao jiao wo xin zhong bu
+    shuang / zen neng gou quan lao jiang hui zhuan xin chang
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/16/wav00.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 73.0
+      duration_s_source: 73.001361
+    singer:
+      id: mal_13
+      gender: male
+      level: professional
+  wav01:
+    file: ch/16/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 17.822
+      duration_s_source: 17.822245
+    singer:
+      id: mal_13
+      gender: male
+      level: professional
+note: 'Lyrics from xikao.com 将相和 (回府 scene: 二黄导板, 回龙, 原板); the 73 s wav00 may cover only part of them. wav01 (18 s) is a fragment
+  whose words could not be transcribed.'
+wiki: ''

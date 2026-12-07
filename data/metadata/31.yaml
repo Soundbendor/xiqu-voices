@@ -1,0 +1,58 @@
+song_id: 31
+song_dir: ch/31/
+language: zh
+play:
+  zh: 西厢记
+  pinyin: xi xiang ji
+  en: Romance of the Western Chamber
+first_line:
+  zh: 碧云天黄花地西风紧
+  pinyin: bi yun tian huang hua di xi feng jin
+  en: Blue clouds in the sky, yellow flowers on the ground, the west wind blows hard
+genre: jingju
+role_type: dan
+emotion_tags:
+- unwilling
+sentiment: negative
+lyrics:
+  zh: 碧云天 黄花地 西风紧 北雁南翔 问晓来谁染得霜林绛 总是离人泪千行
+  zh_modern: 蓝天白云映衬着黄花满地，西风阵阵紧，大雁从北方飞往南方。请问清晨是谁将树林的霜叶染得通红？全都是离别人的眼泪千行。
+  en: The blue sky and white clouds set off the yellow flowers all over the ground, while the west wind blew strongly and
+    the wild geese flew south from the north. Who dyed the frost-covered leaves of the woods red in the morning? It was all
+    the tears of the parting lovers, streaming down in thousands of lines.
+  pinyin: bi yun tian / huang hua di / xi feng jin / bei yan nan xiang / wen xiao lai shui ran de shuang lin jiang / zong
+    shi li ren lei qian xing
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/31/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 68.825
+      duration_s_source: 71.170816
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+  wav01:
+    file: ch/31/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 68.949
+      duration_s_source: 70.200249
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+note: ''
+wiki: ''

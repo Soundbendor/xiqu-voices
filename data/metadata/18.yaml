@@ -1,0 +1,153 @@
+song_id: 18
+song_dir: ch/18/
+language: zh
+play:
+  zh: 穆桂英挂帅
+  pinyin: mu gui ying gua shuai
+  en: Mu Guiying Takes Command
+first_line:
+  zh: 猛听得金鼓响画角声震
+  pinyin: meng ting de jin gu xiang hua jiao sheng zhen
+  en: Suddenly I hear the war drums and painted horns resound
+genre: jingju
+role_type: dan
+emotion_tags:
+- enthusiastic
+- patriotic
+- encouraged
+sentiment: positive
+lyrics:
+  zh: 猛听的金鼓响画角声震 唤起我破天门壮志凌云 想当年桃花马上威风凛凛 敌血飞溅石榴裙 有生之日责当尽 寸土怎能属他人 番王小丑何足论 我一剑能挡百万兵
+  zh_modern: 突然听到金鼓声和画角声震天动地，这唤醒了我攻破天门山、壮志凌云的决心。回想起当年，我骑在桃花色的马上，威风凛凛，敌人的鲜血飞溅在我的石榴裙上。只要我还活着，就应当尽到我的责任，哪怕一寸土地也不能属于别人。那些小国的国王和小丑般的敌人根本不值一提，我一剑就能抵挡百万大军。
+  en: Suddenly, the sound of drums and horns echoed loudly, awakening my determination to break through Tianmen Mountain with
+    soaring ambitions. Looking back on the past, I rode on a peach blossom horse, majestic and powerful, with the enemy's
+    blood splashing on my pomegranate skirt. As long as I am alive, I should fulfill my duty, even if an inch of land cannot
+    belong to others. The kings of those small countries and clown-like enemies are not worth mentioning. I can resist a million
+    troops with just one sword.
+  pinyin: meng ting de jin gu xiang hua jiao sheng zhen / huan qi wo po tian men zhuang zhi ling yun / xiang dang nian tao
+    hua ma shang wei feng lin lin / di xue fei jian shi liu qun / you sheng zhi ri ze dang jin / cun tu zen neng shu ta ren
+    / fan wang xiao chou he zu lun / wo yi jian neng dang bai wan bing
+n_recordings: 8
+recordings:
+  wav00:
+    file: ch/18/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: true
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 47.67
+      duration_s_source: 48.722766
+    singer:
+      id: mal_14
+      gender: male
+      level: amateur
+  wav01:
+    file: ch/18/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 80.632
+      duration_s_source: 80.64034
+    singer:
+      id: fem_10
+      gender: female
+      level: professional
+  wav02:
+    file: ch/18/wav02.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 24
+      duration_s: 57.693
+      duration_s_source: 81.38
+    singer:
+      id: fem_10
+      gender: female
+      level: professional
+  wav03:
+    file: ch/18/wav03.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 81.372
+      duration_s_source: 81.38
+    singer:
+      id: fem_10
+      gender: female
+      level: professional
+  wav04:
+    file: ch/18/wav04.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 24
+      duration_s: 57.727
+      duration_s_source: 84.559683
+    singer:
+      id: fem_10
+      gender: female
+      level: professional
+  wav05:
+    file: ch/18/wav05.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 49.202
+      duration_s_source: 51.014671
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+  wav06:
+    file: ch/18/wav06.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 48.656
+      duration_s_source: 50.282766
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+  wav07:
+    file: ch/18/wav07.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 56.003
+      duration_s_source: 68.5539
+    singer:
+      id: fem_x
+      gender: female
+      level: mixed
+note: ''
+wiki: ''

@@ -1,0 +1,60 @@
+song_id: 36
+song_dir: ch/36/
+language: zh
+play:
+  zh: 锁麟囊
+  pinyin: suo lin nang
+  en: The Unicorn Purse
+first_line:
+  zh: 这才是今生难预料
+  pinyin: zhe cai shi jin sheng nan yu liao
+  en: Truly, this life is hard to foresee
+genre: jingju
+role_type: dan
+emotion_tags: []
+sentiment: positive
+lyrics:
+  zh: 这才是人生难预料 不想团圆在今朝 回首繁华如梦渺 残生一线付惊涛 柳暗花明休啼笑 善果心花可自豪 种福得福如此报 愧我当初赠木桃
+  zh_modern: 这才是人生难以预料，没想到团圆会发生在今天。回首过去，那些繁华就像梦境一样飘渺，我的余生就像一线生机，交付给了惊涛骇浪。尽管前路柳暗花明，我已不再悲喜交加，只愿内心的善良如花朵般绽放，为此我感到自豪。种下善因得到善果，这就是最好的回报，我愧疚于当初赠予你的那一点微薄情意
+  en: Life is indeed unpredictable, never expecting reunions to occur today. Looking back, those moments of prosperity seem
+    as fleeting as a dream. My remaining life, like a thread of hope, is entrusted to the tumultuous waves. Though the path
+    ahead may be obscure with possibilities, I no longer experience extreme joy or sorrow. Instead, I hope that my inner goodness
+    will bloom like a flower, for which I am proud. Good deeds leading to good fruits, this is the best reward. I feel guilty
+    for the small token of affection I once gave you.
+  pinyin: zhe cai shi ren sheng nan yu liao / bu xiang tuan yuan zai jin zhao / hui shou fan hua ru meng miao / can sheng
+    yi xian fu jing tao / liu an hua ming xiu ti xiao / shan guo xin hua ke zi hao / zhong fu de fu ru ci bao / kui wo dang
+    chu zeng mu tao
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/36/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 40.448
+      duration_s_source: 40.999637
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+  wav01:
+    file: ch/36/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 40.695
+      duration_s_source: 41.036054
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+note: ''
+wiki: ''

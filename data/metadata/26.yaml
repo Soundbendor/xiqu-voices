@@ -1,0 +1,63 @@
+song_id: 26
+song_dir: ch/26/
+language: zh
+play:
+  zh: 红灯记
+  pinyin: hong deng ji
+  en: The Red Lantern
+first_line:
+  zh: 我家的表叔数不清
+  pinyin: wo jia de biao shu shu bu qing
+  en: My family has more "uncles" than I can count
+aria_title:
+  zh: 都有一颗红亮的心
+  pinyin: dou you yi ke hong liang de xin
+  en: All have a bright heart
+genre: jingju
+role_type: dan
+emotion_tags: []
+sentiment: positive
+lyrics:
+  zh: 我家的表叔数不清 没有大事不登门 虽说是亲眷不相认 可他比亲眷还要亲 爹爹和奶奶齐声唤亲人 这里的奥妙我也能猜出几分 他们和爹爹都一样 都有一颗红亮的心
+  zh_modern: 我们家的表叔们多得数不清，除非有重要的事情否则不会上门。虽然说是亲戚关系但并不常常相互走动，但他们却比那些常来常往的亲戚还要亲近。爹爹和奶奶都亲切地称呼他们为亲人，其中的奥妙我也能猜出几分。他们和爹爹都一样，都拥有一颗赤诚善良的心。
+  en: There are countless cousins in our family, and they usually won't visit unless there's something important. Although
+    they are relatives, they don't often keep in touch, but they are closer than those relatives who come and go frequently.
+    Both Dad and Grandma affectionately call them family, and I can guess some of the mystery behind it. They are the same
+    as Dad, all possessing a sincere and kind heart.
+  pinyin: wo jia de biao shu shu bu qing / mei you da shi bu deng men / sui shuo shi qin juan bu xiang ren / ke ta bi qin
+    juan hai yao qin / die die he nai nai qi sheng huan qin ren / zhe li de ao miao wo ye neng cai chu ji fen / ta men he
+    die die dou yi yang / dou you yi ke hong liang de xin
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/26/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 45.596
+      duration_s_source: 52.012698
+    singer:
+      id: fem_03
+      gender: female
+      level: amateur
+  wav01:
+    file: ch/26/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 16
+      duration_s: 48.506
+      duration_s_source: 51.497914
+    singer:
+      id: fem_03
+      gender: female
+      level: amateur
+note: ''
+wiki: ''

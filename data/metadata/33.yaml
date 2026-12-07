@@ -1,0 +1,77 @@
+song_id: 33
+song_dir: ch/33/
+language: zh
+play:
+  zh: 锁麟囊
+  pinyin: suo lin nang
+  en: The Unicorn Purse
+first_line:
+  zh: 春秋亭外风雨暴
+  pinyin: chun qiu ting wai feng yu bao
+  en: Outside the Chunqiu Pavilion the storm rages
+genre: jingju
+role_type: dan
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 春秋亭外风雨暴 何处悲声破寂寥 隔帘只见一花轿 想必是新婚度鹊桥 吉日良辰当欢笑 为什么鲛珠化泪抛 此时却又明白了 世上何尝尽富豪 也有饥寒悲怀抱 也有失意痛哭嚎啕 轿内的人儿弹别调 必有隐情在心潮
+  zh_modern: 在春秋亭外，风雨肆虐，寂静中何处传来的悲泣声打破了沉默。我隔着帘子只能看到一顶花轿，想必是新人正踏上婚姻的鹊桥。在这样一个吉祥的日子，本应该是欢笑满堂，但为何却有鲛珠般的泪水被抛洒？此刻，我恍然大悟，世上并非尽是富豪，也有那些忍受着饥寒和悲伤的人，也有那些失意时痛哭流涕的人。轿内的人弹奏着别样的曲调，必定心中有着难以言说的隐情。
+  en: Outside the Spring and Autumn Pavilion, the wind and rain raged, and the sound of sobbing broke the silence. Through
+    the curtain, I could only see a wedding sedan chair, presumably the newlyweds were walking on the Magpie Bridge of marriage.
+    On such an auspicious day, it should have been filled with laughter, but why were tears like pearls being shed? At this
+    moment, I suddenly realized that not everyone in the world is wealthy; there are also those who endure hunger, cold, and
+    sorrow, as well as those who weep bitterly when disappointed. The person inside the sedan chair was playing a different
+    tune, and there must be unspeakable secrets in their heart.
+  pinyin: chun qiu ting wai feng yu bao / he chu bei sheng po ji liao / ge lian zhi jian yi hua jiao / xiang bi shi xin hun
+    du que qiao / ji ri liang chen dang huan xiao / wei shen me jiao zhu hua lei pao / ci shi que you ming bai le / shi shang
+    he chang jin fu hao / ye you ji han bei huai bao / ye you shi yi tong ku hao tao / jiao nei de ren er dan bie diao / bi
+    you yin qing zai xin chao
+n_recordings: 3
+recordings:
+  wav00:
+    file: ch/33/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 154.872
+      duration_s_source: 156.965714
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+  wav01:
+    file: ch/33/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 158.734
+      duration_s_source: 161.962268
+    singer:
+      id: fem_01
+      gender: female
+      level: professional
+  wav02:
+    file: ch/33/wav02.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: true
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 39.062
+      duration_s_source: 39.06288
+    singer:
+      id: mal_14
+      gender: male
+      level: amateur
+note: ''
+wiki: ''

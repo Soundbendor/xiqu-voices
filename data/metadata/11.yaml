@@ -1,0 +1,103 @@
+song_id: 11
+song_dir: ch/11/
+language: zh
+play:
+  zh: 洪羊洞
+  pinyin: hong yang dong
+  en: Hongyang cave
+first_line:
+  zh: 为国家哪何曾半日闲空
+  pinyin: wei guo jia na he ceng ban ri xian kong
+  en: For the nation, when have I ever had half a day of rest
+genre: jingju
+role_type: sheng
+emotion_tags:
+- sad
+sentiment: negative
+lyrics:
+  zh: 为国家哪何曾半日闲空 我也曾征服了塞北西东 官封到节度使皇王恩重 身不爽不由人瞌睡朦胧
+  zh_modern: 为国家效力，我何曾有过半日的空闲。我也曾征服了塞北和西东各地，官至节度使，皇上的恩宠深厚。然而身体不舒服时，也不由自主地感到困倦和模糊。
+  en: In serving the country, I have never had a moment of leisure. I have conquered the northern and western frontiers, and
+    risen to the position of military governor, deeply favored by the emperor. However, when I am not feeling well, I feel
+    sleepy and groggy beyond my control.
+  pinyin: wei guo jia na he zeng ban ri xian kong / wo ye ceng zheng fu le sai bei xi dong / guan feng dao jie du shi huang
+    wang en zhong / shen bu shuang bu you ren ke shui meng long
+n_recordings: 5
+recordings:
+  wav00:
+    file: ch/11/wav00.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 51.938
+      duration_s_source: 51.938027
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav01:
+    file: ch/11/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 53.564
+      duration_s_source: 53.563832
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav02:
+    file: ch/11/wav02.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 149.371
+      duration_s_source: 150.0
+    singer:
+      id: mal_01
+      gender: male
+      level: amateur
+  wav03:
+    file: ch/11/wav03.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 126.172
+      duration_s_source: 128.464626
+    singer:
+      id: mal_01
+      gender: male
+      level: amateur
+  wav04:
+    file: ch/11/wav04.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 16
+      duration_s: 89.489
+      duration_s_source: 90.524263
+    singer:
+      id: mal_x
+      gender: male
+      level: mixed
+note: ''
+wiki: ''

@@ -1,0 +1,56 @@
+song_id: 70
+song_dir: ch/70/
+language: zh
+play:
+  zh: 击鼓骂曹
+  pinyin: ji gu ma cao
+  en: Beating the Drum and Cursing Cao
+first_line:
+  zh: 平生志气运未通
+  pinyin: ping sheng zhi qi yun wei tong
+  en: All my life my ambition has met with ill fortune
+genre: jingju
+role_type: sheng
+emotion_tags: []
+sentiment: positive
+lyrics:
+  zh: 平生志气运未通 似蛟龙困在浅水中 有朝一日春雷动
+  zh_modern: 他一生都有壮志和抱负，但运势尚未通达，就像蛟龙被困在浅水中一样。但总有一天，春天的雷声会响起。
+  en: He has aspirations and ambitions throughout his life, but his luck has not yet prevailed, just like a dragon trapped
+    in shallow water. But one day, the spring thunder will roll.
+  pinyin: ping sheng zhi qi yun wei tong / shi jiao long kun zai qian shui zhong / you zhao yi ri chun lei dong
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/70/wav00.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 72.361
+      duration_s_source: 72.361973
+    singer:
+      id: mal_15
+      gender: male
+      level: professional
+  wav01:
+    file: ch/70/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 48.65
+      duration_s_source: 48.650975
+    singer:
+      id: mal_15
+      gender: male
+      level: professional
+note: Singer relabelled mal_14 -> mal_15 in v1.2 (SVAD spreadsheet). A blind listening test judged song 69 a different singer
+  from mal_14 (3/3, controls 6/6); for song 70 it was inconclusive.
+wiki: ''

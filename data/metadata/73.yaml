@@ -1,0 +1,44 @@
+song_id: 73
+song_dir: ch/73/
+language: zh
+play:
+  zh: 沙家浜
+  pinyin: sha jia bin
+  en: Shajiabang
+first_line:
+  zh: 朝霞映在阳澄湖上
+  pinyin: zhao xia ying zai yang cheng hu shang
+  en: The morning glow shines on Yangcheng Lake
+genre: jingju
+role_type: sheng
+emotion_tags: []
+sentiment: positive
+lyrics:
+  zh: 朝霞映在阳澄湖上 芦花放稻谷香岸柳成行 全凭着劳动人民一双手 画出了锦绣江南鱼米乡 祖国的好山河寸土不让 岂容日寇逞凶狂
+  zh_modern: 朝霞映照在阳澄湖上，芦花摇曳，稻谷飘香，岸边的柳树排列成行。这一切美景都是劳动人民用他们的双手创造出来的，他们绘制出了锦绣江南的鱼米之乡。祖国的壮丽山河，每一寸土地都不能让给别人，怎能容忍日本侵略者在此猖獗作乱。
+  en: The morning glow reflects on Yangcheng Lake, with reeds swaying, rice paddies fragrant, and willows lining the shore.
+    All these beautiful landscapes are created by the laboring people with their hands, and they have painted the fish-and-rice
+    land of the splendid Jiangnan region. The magnificent mountains and rivers of our country, every inch of land, should
+    not be given to others. How can we tolerate the rampage of Japanese invaders here?
+  pinyin: zhao xia ying zai yang cheng hu shang / lu hua fang dao gu xiang an liu cheng hang / quan ping zhe lao dong ren
+    min yi shuang shou / hua chu le jin xiu jiang nan yu mi xiang / zu guo de hao shan he cun tu bu rang / qi rong ri kou
+    cheng xiong kuang
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/73/wav00.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 16
+      duration_s: 85.154
+      duration_s_source: 85.599524
+    singer:
+      id: mal_x
+      gender: male
+      level: mixed
+note: ''
+wiki: ''

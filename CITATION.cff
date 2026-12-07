@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Xiqu Voices, please cite it and the work it grew out of."
+title: "Xiqu Voices: A Chinese Opera Audio and Lyrics Corpus"
+version: "1.3"
+license: CC-BY-NC-SA-4.0
+authors:
+  - name: "Soundbendor Lab"
+repository-code: "https://github.com/Soundbendor/xiqu-voices"
+preferred-citation:
+  type: thesis
+  title: "Comparative Analysis of Sentiment in Chinese Opera with Different Features"
+  thesis-type: "Research project in lieu of thesis, M.S. in Computer Science"
+  institution:
+    name: "Oregon State University"
+  year: 2025
+  authors:
+    - family-names: Wang
+      given-names: Shengxuan
+  url: "https://www.soundbendor.org/assets/pdf/theses/wang2025comparative.pdf"

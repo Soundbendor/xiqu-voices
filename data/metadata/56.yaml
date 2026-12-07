@@ -1,0 +1,44 @@
+song_id: 56
+song_dir: ch/56/
+language: zh
+play:
+  zh: 打金枝
+  pinyin: Da jin zhi
+  en: Striking the Golden Branch
+first_line:
+  zh: 在宫院我领了万岁的旨意
+  pinyin: Zai gong yuan wo ling le wan sui de zhi yi
+  en: In the palace I received the Emperor's decree
+genre: yuju
+role_type: dan
+emotion_tags: []
+sentiment: positive
+lyrics:
+  zh: 在宫院我领了万岁旨意 上前去劝一劝驸马爱婿 劝驸马你休发少年的脾气 国母我爱女儿更疼女婿 我女儿不拜寿是她无礼 你不该吃酒带醉怒气冲冲 进得宫去大骂一气
+  zh_modern: 在皇宫里，我接到了皇帝的旨意，前去劝解我那尊贵的驸马女婿。我劝驸马你，不要意气用事，毕竟你还年轻。作为国母，我疼爱我的女儿，但也同样疼爱你这位女婿。我女儿没有来拜寿，是她的失礼之处，但你不该在喝了酒后，怒气冲冲地冲进皇宫，大声斥责。
+  en: In the palace, I received the emperor's imperial decree to go and advise my noble son-in-law, the royal consort. I advised
+    you, my son-in-law, not to act impulsively, as you are still young. As the queen mother, I cherish my daughter, but I
+    also equally cherish you, my son-in-law. My daughter's failure to come and greet on the occasion of the birthday celebration
+    was her disrespect, but you should not have, in a drunken rage, stormed into the palace and loudly scolded.
+  pinyin: zai gong yuan wo ling le wan sui zhi yi / shang qian qu quan yi quan fu ma ai xu / quan fu ma ni xiu fa shao nian
+    de pi qi / guo mu wo ai nv er geng teng nv xu / wo nv er bu bai shou shi ta wu li / ni bu gai chi jiu dai zui nu qi chong
+    chong / jin de gong qu da ma yi qi
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/56/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 104.501
+      duration_s_source: 115.088231
+    singer:
+      id: fem_09
+      gender: female
+      level: professional
+note: ''
+wiki: ''

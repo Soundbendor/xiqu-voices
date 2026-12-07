@@ -1,0 +1,41 @@
+song_id: 49
+song_dir: ch/49/
+language: zh
+play:
+  zh: 牡丹亭-拾画
+  pinyin: Mu dan ting-shi hua
+  en: 'The Peony Pavilion: Finding the Portrait'
+first_line:
+  zh: 则见风月暗消磨
+  pinyin: ze jian feng yue an xiao mo
+  en: I see the wind and moon quietly wearing away
+genre: jingju
+role_type: sheng
+emotion_tags:
+- sad
+sentiment: negative
+lyrics:
+  zh: 则见风月暗消磨 画墙西正南侧左
+  zh_modern: 于是便看见风月的美好在悄无声息中消逝，那面画墙正西方偏南的一侧的风景也渐次隐去。
+  en: As a result, the beauty of the moonlit night gradually faded away in silence, and the scenery on the western side of
+    the painted wall, slightly to the south, began to fade away as well.
+  pinyin: ze jian feng yue an xiao mo / hua qiang xi zheng nan ce zuo
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/49/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 56.168
+      duration_s_source: 63.154762
+    singer:
+      id: mal_03
+      gender: male
+      level: professional
+note: ''
+wiki: ''

@@ -1,0 +1,77 @@
+song_id: 13
+song_dir: ch/13/
+language: zh
+play:
+  zh: 淮河营
+  pinyin: huai he ying
+  en: Huaihe Camp
+first_line:
+  zh: 淮南王他把令传下
+  pinyin: huai nan wang ta ba ling chuan xia
+  en: The Prince of Huainan has handed down his order
+genre: jingju
+role_type: sheng
+emotion_tags:
+- confident
+sentiment: positive
+lyrics:
+  zh: 淮南王他把令传下 分作三班去见他 分明是先把虎威诈 不由得我等笑哈哈 此时间不可闹笑话 胡言乱语怎瞒咱 在长安是你夸大话 为什么事到如今耍奸滑 左手拉住了李左车 右手再把栾布拉 三人同把那鬼门关上爬 生死二字且由它
+  zh_modern: 淮南王他下了命令，分作三班去见他。这明显是先要显摆他的威风，让我们这些人都忍不住笑出声来。这个时候可不能闹出笑话来，胡言乱语怎能瞒过我们？在长安时你可是夸下海口，为什么事到如今却开始耍起滑头来？左手拉住了李左车，右手又把栾布拉过来，你们三人一起爬上那鬼门关，生死二字暂且就由它去吧。
+  en: The King of Huainan issued an order to be divided into three groups to meet him. It was obviously a show of his power,
+    making us all unable to hold back our laughter. We can't make a mockery of this situation. How could we be deceived by
+    your nonsense? You boasted greatly in Chang'an, but why are you playing tricks now? With your left hand grabbing Li Zuoche
+    and your right hand pulling over Luan Bu, you three climb up to the Gates of Hell together, leaving the matter of life
+    and death to fate for now.
+  pinyin: huai nan wang ta ba ling chuan xia / fen zuo san ban qu jian ta / fen ming shi xian ba hu wei zha / bu you de wo
+    deng xiao ha ha / ci shi jian bu ke nao xiao hua / hu yan luan yu zen man zan / zai chang an shi ni kua da hua / wei shen
+    me shi dao ru jin shua jian hua / zuo shou la zhu le li zuo che / you shou zai ba luan bu la / san ren tong ba na gui
+    men guan shang pa / sheng si er zi qie you ta
+n_recordings: 3
+recordings:
+  wav00:
+    file: ch/13/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 90.512
+      duration_s_source: 91.903129
+    singer:
+      id: mal_13
+      gender: male
+      level: professional
+  wav01:
+    file: ch/13/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 87.986
+      duration_s_source: 89.093061
+    singer:
+      id: mal_13
+      gender: male
+      level: professional
+  wav02:
+    file: ch/13/wav02.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 2
+      bit_depth: 16
+      duration_s: 25.773
+      duration_s_source: 26.01
+    singer:
+      id: mal_x
+      gender: male
+      level: mixed
+note: ''
+wiki: ''

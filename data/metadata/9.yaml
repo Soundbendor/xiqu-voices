@@ -1,0 +1,128 @@
+song_id: 9
+song_dir: ch/9/
+language: zh
+play:
+  zh: 三家店
+  pinyin: san jia dian
+  en: The third remote inn
+first_line:
+  zh: 将身儿来至在大街口
+  pinyin: jiang shen er lai zhi zai da jie kou
+  en: I make my way to the mouth of the main street
+genre: jingju
+role_type: sheng
+emotion_tags:
+- worried
+- missing
+- frustrated
+sentiment: negative
+lyrics:
+  zh: 将身儿来至在大街口 尊一声列位宾朋听从头 一不是响马并贼寇 二不是歹人把城偷 杨林与我来争斗 因此上发配到登洲 舍不得老爷的恩情有 舍不得衙役们众班头 实难舍街坊四邻与我的好朋友 舍不得老娘白了头 娘生儿连心肉 儿行千里母担忧 儿想娘亲难叩首
+    娘想儿来泪双流 眼见得红日坠落在西山后 叫一声解差把店投
+  zh_modern: 我走到了这繁华的大街上，各位来宾朋友请听我从头说起：我既不是响马也不是贼寇，更不是歹人偷偷进了城。我和杨林发生了争斗，因此被发配到登洲。我舍不得老爷的恩情，舍不得那些衙役和众班头，也舍不得街坊四邻和我的好朋友们。我更是舍不得我那头发已经花白的母亲。娘生了我，我们母子连心，我远行千里母亲总是担忧。我想念母亲却难以向她叩首行礼，而母亲思念我时则泪水直流。眼看着红日已经西沉，我喊一声解差，我们去投宿吧。
+  en: As I arrived at the bustling intersection, I would like to tell you all the story from the beginning. I am neither a
+    robber nor a thief, nor am I a bad person sneaking into the city. I got into a fight with Yang Lin, and that's why I was
+    exiled to Dengzhou. I cannot bear to part with my master's kindness, nor can I leave behind the officers and my fellow
+    comrades. I am truly reluctant to bid farewell to my neighbors and good friends. What hurts the most is the thought of
+    my mother, whose hair has turned white. As a mother and son, our hearts are connected. She worries whenever I travel far
+    away. It's hard for me to kneel before her and express my gratitude, while she sheds tears whenever she thinks of me.
+    As I see the red sun setting behind the western mountains, I call out to the escort and ask to find a place to rest.
+  pinyin: jiang shen er lai zhi zai da jie kou / zun yi sheng lie wei bin peng ting cong tou / yi bu shi xiang ma bing zei
+    kou / er bu shi dai ren ba cheng tou / yang lin yu wo lai zheng dou / yin ci shang fa pei dao deng zhou / she bu de lao
+    ye de en qing you / she bu de ya yi men zhong ban tou / shi nan she jie fang si lin yu wo de hao peng you / she bu de
+    lao niang bai le tou / niang sheng er lian xin rou / er xing qian li mu dan you / er xiang niang qin nan kou shou / niang
+    xiang er lai lei shuang liu / yan jian de hong ri zhui luo zai xi shan hou / jiao yi sheng jie chai ba dian tou
+n_recordings: 6
+recordings:
+  wav00:
+    file: ch/9/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 96000
+      channels: 2
+      bit_depth: 24
+      duration_s: 82.232
+      duration_s_source: 103.00101
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav01:
+    file: ch/9/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 91.178
+      duration_s_source: 91.616077
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav02:
+    file: ch/9/wav02.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 96000
+      channels: 2
+      bit_depth: 24
+      duration_s: 82.5
+      duration_s_source: 103.602063
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav03:
+    file: ch/9/wav03.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 91.179
+      duration_s_source: 91.617687
+    singer:
+      id: mal_12
+      gender: male
+      level: professional
+  wav04:
+    file: ch/9/wav04.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 51.636
+      duration_s_source: 62.5
+    singer:
+      id: mal_x
+      gender: male
+      level: mixed
+  wav05:
+    file: ch/9/wav05.wav
+    source_dataset: jingju_a_cappella
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 57.401
+      duration_s_source: 62.960363
+    singer:
+      id: mal_x
+      gender: male
+      level: mixed
+note: ''
+wiki: ''

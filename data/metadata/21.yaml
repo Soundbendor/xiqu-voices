@@ -1,0 +1,64 @@
+song_id: 21
+song_dir: ch/21/
+language: zh
+play:
+  zh: 刺虎
+  pinyin: ci hu
+  en: Stabbing the Tiger
+first_line:
+  zh: 蕰君仇
+  pinyin: wen jun chou
+  en: Nursing hatred for my sovereign's foe
+qupai:
+  zh: 端正好
+  pinyin: duan zheng hao
+genre: kunqu
+role_type: dan
+emotion_tags:
+- hatred
+- vengeance
+- grief
+sentiment: negative
+lyrics:
+  zh: 蕰君仇 含国恨 切切地 蕰君仇 愤愤地 含国恨 誓捐躯 要把那仇人手刃 因此上苟且偷生一息存 这就里谁知悯
+  zh_modern: 心中深藏着对君主的仇恨，满怀对国家的悲愤。这份仇恨和悲愤如此深切，我发誓要亲手斩下仇人的头颅。因此，我苟且偷生，只为保存一丝气息，等待复仇的时机。然而，又有谁知道我心中的这份痛苦和无奈呢？
+  en: Deep within my heart lies hatred for the monarch and indignation towards the country. This hatred and indignation are
+    so profound that I swear to personally decapitate my enemy. Therefore, I scrape by, living a meager life, just to hold
+    onto a shred of breath, waiting for the moment of revenge. However, who knows of the pain and helplessness that reside
+    within my heart?
+  pinyin: wen jun chou / han guo hen / qie qie di / wen jun chou / fen fen di / han guo hen / shi juan qu / yao ba na chou
+    ren shou ren / yin ci shang gou qie tou sheng yi xi cun / zhe jiu li shui zhi min
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/21/wav00.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 153.012
+      duration_s_source: 156.0
+    singer:
+      id: fem_02
+      gender: female
+      level: amateur
+  wav01:
+    file: ch/21/wav01.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 24
+      duration_s: 138.726
+      duration_s_source: 156.0
+    singer:
+      id: fem_02
+      gender: female
+      level: amateur
+note: ''
+wiki: ''

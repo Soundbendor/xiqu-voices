@@ -1,0 +1,64 @@
+song_id: 22
+song_dir: ch/22/
+language: zh
+play:
+  zh: 牡丹亭-寻梦
+  pinyin: mu dan ting-xun meng
+  en: 'The Peony Pavilion: Seeking the Dream'
+first_line:
+  zh: 偶然间心似缱
+  pinyin: ou ran jian xin shi qian
+  en: By chance my heart seems held fast
+qupai:
+  zh: 江儿水
+  pinyin: Jiang er shui
+genre: kunqu
+role_type: dan
+emotion_tags:
+- sad
+- hopeless
+sentiment: negative
+lyrics:
+  zh: 偶然间心似缱 在梅树边 似这等花花草草由人恋 生生死死随人愿 便酸酸楚楚无人怨 待打并香魂一片 阴雨梅天 阿呀人儿吓 守的个梅根相见
+  zh_modern: 偶然间，我的心好像被牵绊住了，在梅树的旁边。像这样，花花草草任人爱恋，生与死都随人愿，即便有些酸楚和苦闷，也无人抱怨。等到香魂飘散成一片，在阴雨绵绵的梅雨时节，哎呀，我的心上人呀，我会坚守在这里，直到与梅树的根相见。
+  en: Occasionally, my heart seems to be tethered, beside the plum tree. Like this, flowers and grasses are loved by anyone,
+    life and death are subject to one's wishes, and even with some sorrow and distress, there is no one to complain. When
+    the fragrant soul dissipates into pieces, during the rainy plum rains, ah, my beloved, I will stand firm here until I
+    meet the roots of the plum tree.
+  pinyin: ou ran jian xin shi qian / zai mei shu bian / shi zhe deng hua hua cao cao you ren lian / sheng sheng si si sui
+    ren yuan / bian suan suan chu chu wu ren yuan / dai da bing xiang hun yi pian / yin yu mei tian / a ya ren er xia / shou
+    de ge mei gen xiang jian
+n_recordings: 2
+recordings:
+  wav00:
+    file: ch/22/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 173.93
+      duration_s_source: 180.0
+    singer:
+      id: fem_02
+      gender: female
+      level: amateur
+  wav01:
+    file: ch/22/wav01.wav
+    source_dataset: svad
+    accompaniment: accompanied
+    cross_gender_role: false
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 179.121
+      duration_s_source: 180.0
+    singer:
+      id: fem_02
+      gender: female
+      level: amateur
+note: ''
+wiki: ''

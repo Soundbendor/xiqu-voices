@@ -1,0 +1,40 @@
+song_id: 61
+song_dir: ch/61/
+language: zh
+play:
+  zh: 锁麟囊
+  pinyin: suo lin nang
+  en: The Unicorn Purse
+first_line:
+  zh: 一霎时把七情俱已昧尽
+  pinyin: yi sha shi ba qi qing ju yi mei jin
+  en: In an instant all my feelings are numbed
+genre: jingju
+role_type: dan
+emotion_tags: []
+sentiment: negative
+lyrics:
+  zh: 一霎时把七情俱已昧尽 参透了酸辛处泪湿衣襟
+  zh_modern: 一刹那间，所有的七情六欲都已消失殆尽，当我深刻领悟了生活的辛酸与苦涩，泪水不禁打湿了衣襟。
+  en: In a flash, all emotions were gone. As I profoundly grasped the bitterness and sorrow of life, tears couldn't help but
+    wet my clothes.
+  pinyin: yi sha shi ba qi qing ju yi mei jin / can tou le suan xin chu lei shi yi jin
+n_recordings: 1
+recordings:
+  wav00:
+    file: ch/61/wav00.wav
+    source_dataset: svad
+    accompaniment: a_cappella
+    cross_gender_role: true
+    audio:
+      sample_rate: 44100
+      channels: 1
+      bit_depth: 16
+      duration_s: 123.234
+      duration_s_source: 123.275964
+    singer:
+      id: mal_14
+      gender: male
+      level: amateur
+note: ''
+wiki: ''
