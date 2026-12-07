@@ -15,8 +15,11 @@ rendering, toneless pinyin and an English translation, plus emotion tags and a s
 | Audio | WAV, mostly 44.1 kHz 16- or 24-bit, 4 files at 96 kHz, as received from the sources |
 
 ## Getting the data
-The metadata, lyrics and translations are in this repository (`data/`). The audio (about 1.7 GB) is attached to the
-[latest release](../../releases/latest) as two zip files. Unzip both into the same folder to get `audio/<song_id>/wavNN.wav`.
+The **audio is two zip files** (about 1.4 GB in all), attached to the [v1.3 release](https://github.com/Soundbendor/xiqu-voices/releases/tag/v1.3), not stored in the repository files:
+- [xiqu-voices-v1.3-audio-part1.zip](https://github.com/Soundbendor/xiqu-voices/releases/download/v1.3/xiqu-voices-v1.3-audio-part1.zip) (704 MiB)
+- [xiqu-voices-v1.3-audio-part2.zip](https://github.com/Soundbendor/xiqu-voices/releases/download/v1.3/xiqu-voices-v1.3-audio-part2.zip) (680 MiB)
+
+Unzip both into the same folder to get `audio/<song_id>/wavNN.wav`. The metadata, lyrics and translations are in this repository (`data/`).
 
 ```
 data/songs.csv          one row per song: titles, first line, genre, role type, emotion tags, sentiment
