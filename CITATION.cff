@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Xiqu Voices, please cite it and the work it grew out of."
 title: "Xiqu Voices: A Chinese Opera Audio and Lyrics Corpus"
-version: "1.3"
+version: "1.0"
 license: CC-BY-NC-SA-4.0
 authors:
   - name: "Soundbendor Lab"
